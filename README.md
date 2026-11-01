@@ -13,9 +13,11 @@ Here are some ideas to get you started:
 -->
 
 # About this repository
-This repository contains the building blocks for J's personal website. Specifically, it's their Digital Lab. They intend to get up to S.T.E.M here (Shenanigans, Tomfoolery, Escapades, Mischief). There is no project timeline/deadline for the building of this Lab. It is forever changing at its own pace.
+This repository contains the building blocks for my personal website. It is my blog and Digital Lab. I fully intend to get up to S.T.E.M here (Shenanigans, Tomfoolery, Escapades, Mischief). There is no project timeline/deadline for this website. It is forever changing at its own pace, and subject to my level of coding skills (which as of Nov 2026, is at an absolute beginner level teehee).
 
 ## Upcoming additions I'd like to make
+- Make blog posts that are titled, have "pretty permalinks", are tagged
+- A blog post archive, filter by chronological order (Year > Month) and/or tag(s)
 - Interactive What's in my Bag
 - Interactive View of my Sketchbook
 - Splash page for Art Project
